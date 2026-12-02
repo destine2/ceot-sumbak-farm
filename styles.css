@@ -992,6 +992,30 @@ button.galleryItem:hover {
     box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.5);
 }
 
+.lightboxNav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    font-size: 2.4rem;
+    line-height: 1;
+    width: 3rem;
+    height: 3rem;
+    padding-bottom: 0.25rem;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 300ms ease;
+}
+
+.lightboxNav:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.lightboxPrev { left: 1.5rem; }
+.lightboxNext { right: 1.5rem; }
+
 /* ~~~~~~~~~~~~~~~~~End of Gallery Section~~~~~~~~~~~~~~ */
 
 
@@ -1670,6 +1694,8 @@ button.galleryItem:hover {
         top: 0.75rem;
         right: 0.75rem;
     }
+    .lightboxPrev { left: 0.5rem; }
+    .lightboxNext { right: 0.5rem; }
     .lightboxImage {
         max-width: calc(100vw - 2rem);
         max-height: 80vh;

@@ -32,6 +32,14 @@ export const products = [
         inquire: true,
     },
     {
+        name: 'Cattle',
+        inquiry: 'cattle',
+        icon: 'fa-paw',
+        description: 'Healthy, well-kept cattle raised on our Rufunsa farm, available for local sale. Message us on WhatsApp for current stock, breed details, and pricing.',
+        featured: true,
+        inquire: true,
+    },
+    {
         name: 'Eggs',
         inquiry: 'eggs',
         icon: 'fa-egg',
@@ -87,5 +95,58 @@ export const photos = [
         alt: 'Goats and livestock grazing at CEOT Sumbak Farms in Rufunsa, Zambia',
         label: 'Goats and livestock grazing',
         teaser: true,
+    },
+    {
+        file: 'ceot-cattle-herd.jpg',
+        alt: 'Brown cattle standing together in the kraal at CEOT Sumbak Farms',
+        label: 'Cattle in the kraal',
+        teaser: true,
+    },
+    {
+        file: 'ceot-farmer-bull.jpg',
+        alt: 'Man in a CEOT Sumbak Farm T-shirt standing at a gate beside a large brown bull',
+        label: 'At the gate with a bull',
+        teaser: true,
+    },
+    {
+        file: 'ceot-bull-handler.jpg',
+        alt: 'Woman standing with her arms around a dark humped bull, with the herd behind them',
+        label: 'A bull with one of its admirers',
+    },
+    {
+        file: 'ceot-goat-pen.jpg',
+        alt: 'Man in a CEOT Sumbak Farm T-shirt in front of a pen of goats',
+        label: 'Beside the goat pen',
+        teaser: true,
+    },
+    {
+        file: 'ceot-bull.jpg',
+        alt: 'Side view of a large brown humped bull walking on straw',
+        label: 'Humped bull up close',
+    },
+    {
+        file: 'ceot-feeding-area.jpg',
+        alt: 'Cattle gathered near the feeding troughs at CEOT Sumbak Farms',
+        label: 'Cattle at the feeding troughs',
+    },
+    {
+        file: 'ceot-herd-selfie-1.jpg',
+        alt: 'Man in a CEOT Sumbak Farm T-shirt with a herd of brown cattle behind him',
+        label: 'Out with the herd',
+    },
+    {
+        file: 'ceot-herd-selfie-2.jpg',
+        alt: 'Man in a CEOT Sumbak Farm T-shirt with brown cattle and farm trees behind him',
+        label: 'Among the cattle',
+    },
+    {
+        file: 'ceot-farm-pens.jpg',
+        alt: 'Cattle in the pens with the raised farm shed and guard rails behind',
+        label: 'The pens at CEOT Sumbak Farms',
+    },
+    {
+        file: 'ceot-farm-workers.jpg',
+        alt: 'Cattle in the pen with farm workers and the raised shed in the background',
+        label: 'Farm workers and the herd',
     },
 ];
